@@ -1,0 +1,21 @@
+.certificate{
+    background-color: #d7d3c9;
+    border: 3px solid black;
+    border-radius: 7px;
+}
+
+.certificate h1{
+    text-align: center;
+}
+
+.signature{
+   margin-top: 5px;
+   margin-bottom: 5px;
+   margin-left: 2px;
+   margin-right: 2px;
+}
+
+.signature-line{
+    padding-left: 10px;
+    padding-bottom: 15px;
+}

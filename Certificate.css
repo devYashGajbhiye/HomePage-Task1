@@ -1,0 +1,27 @@
+.certificate{
+    background-color: #fdf6e3;
+    border: 3px solid black;
+    border-radius: 7px;
+}
+
+.certificate h1{
+    font-size: 30px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.certificate p, h2{
+    text-align: center;
+}
+
+.signature{
+   margin-top: 5px;
+   margin-bottom: 5px;
+   margin-left: 2px;
+   margin-right: 2px;
+}
+
+.signature-line{
+    padding-left: 10px;
+    padding-bottom: 15px;
+}
