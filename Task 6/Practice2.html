@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+  position: relative;
+  width: 400px;
+  height: 300px;
+  border: 2px solid black;
+  margin-bottom: 50px;
+}
+
+.box {
+  width: 100px;
+  height: 50px;
+  background-color: lightcoral;
+  margin: 5px;
+  color: white;
+  text-align: center;
+  line-height: 50px;
+}
+
+/* Different positions */
+.relative {
+  position: relative;
+  top: 20px;
+  left: 20px;
+}
+
+.absolute {
+  position: absolute;
+  top: 50px;
+  right: 20px;
+}
+
+.fixed {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background: green;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  background: purple;
+}
+    </style>
+</head>
+<body>
+    <h2>Position Example</h2>
+    <div class="container">
+        <div class="box">Static (default)</div>          
+        <div class="box relative">Relative</div>
+        <div class="box absolute">Absolute</div>
+    </div>
+
+     <div class="box sticky">Sticky Header</div>
+        <p>Scroll down to see sticky effect...</p>
+        <p style="height: 1000px;">Keep scrolling to see fixed box at bottom right!</p>
+    <div class="box fixed">Fixed</div>
+</body>
+</html>

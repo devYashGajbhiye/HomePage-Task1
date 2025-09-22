@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <style>
+        body{
+            background: linear-gradient(90deg, #e3ffe7 0%, #d9e7ff 100%);
+            align-items: center;
+            display: flex;
+            justify-content: center;
+        }
+        .container{
+            background-color: tomato;
+            width: 300px;
+            border-radius: 15px;
+            padding: 10px;
+        }
+
+        .container h2{
+            text-align: center;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+        }
+
+        label{
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        
+        input{
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        button{
+            padding: 12px;
+            background: linear-gradient(90deg, #e3ffe7 0%, #d9e7ff 100%);
+            color: tomato;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Signup</h2>
+        <form action="">
+            <label for="firstname">First Name:</label>
+            <input type="text" placeholder="Enter First Name">
+            <label for="lastname">Last Name:</label>
+            <input type="text" placeholder="Enter Last Name">
+            <label for="email">Email:</label>
+            <input type="email" placeholder="Enter Email">
+            <label for="password">Password:</label>
+            <input type="password" placeholder="Enter Password">
+            <button>Submit</button>
+        </form>
+    </div>
+    
+</body>
+</html>

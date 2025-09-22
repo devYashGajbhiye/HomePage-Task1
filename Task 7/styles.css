@@ -1,0 +1,103 @@
+.container2{
+    border-bottom: 1px solid black;
+    background-color: tomato;
+    margin: 0;
+    
+}
+
+.h2{
+    display: flex;
+    height: 50px;
+    width: 50px;
+}
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar li a {
+    text-decoration: none;
+    padding: 8px 12px;
+    color: black;
+}
+
+.navbar li a:hover {
+    background-color: lightgray;
+}
+
+.navbar li:first-child a {
+    text-decoration: underline; 
+}
+
+
+
+.container{
+    border: 1px solid black;
+    margin-top: 10px;
+}
+
+.btn{
+    background-color: violet;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: purple;
+    color: white;
+}
+
+.btn:active{
+    color: blueviolet;
+}
+
+
+.container3{
+    border: 1px solid black;
+    margin-top: 10px;
+}
+
+.form form{
+    display: flex;
+    gap: 10px;
+}
+
+input,textarea{
+    padding: 8px;
+    margin: 5px 0;
+    width: 200px;
+    border: 2px solid;
+}
+
+input:focus,textarea:focus{
+    border-color: blue;
+    outline: none;
+}
+
+
+.container4{
+    border: 1px solid black;
+    margin-top: 10px;
+}
+.table{
+    text-align: center;
+    padding: 5px;
+}
+ tr:nth-child(even){
+    background-color: lightgray;
+}
+
+tr:nth-child(odd){
+    background-color: grey;
+}
+
+tr:nth-child(even):hover{
+    background-color: lightblue;
+}
+
+tr:nth-child(odd):hover{
+    background-color: aquamarine;
+}
